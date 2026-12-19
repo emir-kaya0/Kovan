@@ -70,7 +70,8 @@ Kurulum sırasında kaydedilen her öğeye bir güven derecesi atanır (**yükse
 ## 5. Güncellemeler ve internet kullanımı
 
 ### Uygulama güncellemeleri ("Güncellemeleri denetle")
-- **Uygulamalar** sayfasının sağ üstündeki **Güncellemeleri denetle** düğmesi manifestleri yeniden okur ve yeni sürüm kaynağı tanımlı uygulamalar için GitHub, winget ya da yayıncı sayfasını kontrol eder.
+- **Uygulamalar** sayfasının sağ üstündeki **Güncellemeleri denetle** düğmesi kurulu uygulamaların yeni sürümü için GitHub, winget ya da yayıncı sayfasını kontrol eder (kendi kendini güncelleyenler hariç).
+- Kurulu olmayan bir uygulamanın yeni sürümüne, kurulum ekranını açtığında bakılır. **Tüm kataloğu denetle** hepsine birden bakar; uzun sürer ve GitHub'ın saatlik sınırına takılabilir.
 - Bulunan yeni sürümler **Yeni sürümler** ekranında eski ve yeni sürüm/adres bilgileri yan yana olacak şekilde gösterilir.
 - Manifest ancak sen karttaki **Manifesti güncelle** düğmesiyle onaylarsan değişir (eski manifest yedeklenir). Ardından **Uygulamalar** veya **Güncellemeler** bölümünden **Güncelle...** diyerek yeni sürümü kurabilirsin.
 
@@ -82,7 +83,7 @@ Kurulum sırasında kaydedilen her öğeye bir güven derecesi atanır (**yükse
 ### Kovan ne zaman internete çıkar?
 Kovan yalnızca şu durumlarda internete bağlanır:
 1. Açılışta Kovan'ın kendi yeni sürümünü sessizce denetlerken.
-2. Sen **Güncellemeleri denetle** düğmesine bastığında yeni uygulama sürümlerini kontrol ederken.
+2. Sen **Güncellemeleri denetle** düğmesine bastığında ya da bir uygulamanın kurulum ekranını açtığında yeni sürümü kontrol ederken.
 3. Bir uygulamayı kurarken veya güncellerken kurulum dosyasını resmi kaynaktan indirirken.
 4. Ayarlar'da **Kovan açılınca uygulama güncellemelerini denetle** açıksa (varsayılan kapalı) her açılışta.
 
